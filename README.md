@@ -1,3 +1,6 @@
+NAMA : M. ATHALLAH NOOR IMAN
+NIM  : 2609076033
+
 # Latar Belakang 
 Instalasi penerangan pada lorong yang panjang membutuhkan kabel yang panjang pula. Semakin panjang kabel dan semakin kecil luas penampangnya, semakin besar hambatannya, sehingga terjadi drop tegangan. Jika drop tegangan terlalu besar, lampu di ujung lorong dapat redup atau tidak bekerja optimal. Karena itu dibuat program untuk menghitung drop tegangan dan menilai kelayakan kabel.
 
